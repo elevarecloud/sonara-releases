@@ -26,7 +26,7 @@
 
 <br>
 
-<img src="assets/head-install.svg" width="640" alt="Install. Ready in a minute.">
+<img src="assets/head-install.svg" width="450" alt="Install. Ready in a minute.">
 
 **Windows 10 / 11**
 1. Download [Sonara-Setup.exe](https://github.com/elevarecloud/sonara-releases/releases/latest/download/Sonara-Setup.exe) and open it.
@@ -39,7 +39,7 @@
 
 <br>
 
-<img src="assets/site-faq-head.jpg" width="640" alt="Questions. Good to know.">
+<img src="assets/site-faq-head.jpg" width="450" alt="Questions. Good to know.">
 
 <details>
 <summary>Is Sonara free?</summary>
