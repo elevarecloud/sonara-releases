@@ -12,9 +12,9 @@ Your music, together. A free music player for Windows and Android, made in Sri L
 
 <br>
 
-<a href="https://github.com/elevarecloud/sonara-releases/releases/latest/download/Sonara-Setup.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows-ff6a2b?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows" height="40"></a>
+<a href="https://github.com/elevarecloud/sonara-releases/releases/latest/download/Sonara-Setup.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows-ff6a2b?style=flat-square&logo=windows&logoColor=white" alt="Download for Windows" height="34"></a>
 &nbsp;
-<a href="https://github.com/elevarecloud/sonara-releases/releases/latest/download/Sonara.apk"><img src="https://img.shields.io/badge/Download%20for%20Android-2b2b2b?style=for-the-badge&logo=android&logoColor=3ddc84" alt="Download for Android" height="40"></a>
+<a href="https://github.com/elevarecloud/sonara-releases/releases/latest/download/Sonara.apk"><img src="https://img.shields.io/badge/Download%20for%20Android-2b2b2b?style=flat-square&logo=android&logoColor=3ddc84" alt="Download for Android" height="34"></a>
 
 <br><br>
 
